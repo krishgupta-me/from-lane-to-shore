@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 530" role="img" aria-labelledby="title desc">
+<title id="title">Worli Koliwada: an interpretive fort and shore route</title>
+<desc id="desc">North is up. Worli Fort sits inland on the point, southeast of Batteri Jetty. Cleveland Bunder is a separate landing near the village entry, farther south.</desc>
+<rect width="760" height="530" fill="#192e33"/>
+<path d="M449-16 438 24l-34 28-18 28-46 25-8 26 12 25-16 17 12 20-15 26 28 21-7 26 28 31-8 31 21 50-18 40-4 52-47 96H780V-16Z" fill="#b7a78c" stroke="#d4c6a7" stroke-width="2"/>
+<path d="M472 15l-21 42 22 34-40 37 15 32-24 41 37 17-16 31 20 27-4 49 23 28-41 73-7 69m81-330-52 115 55 20 27 84-43 100M482 52l52 23 70-24m-140 81 120 36 94-37m-230 120 48 4 49-22 130 72m-203 42 92-19 92 123" fill="none" stroke="#887b64" opacity=".7" stroke-width="3"/>
+<path d="M91-10c20 127 48 230 7 543" fill="none" stroke="#72939b" stroke-width="6"/>
+<path d="M92-10c19 125 47 231 6 543" fill="none" stroke="#bfd0ca" stroke-width="1" stroke-dasharray="9 8"/>
+<g fill="#d7e3de" font-family="system-ui,sans-serif">
+<text x="24" y="49" font-size="14" letter-spacing="2">NORTH ↑</text><text x="29" y="267" font-size="15" transform="rotate(-87 29 267)">BANDRA–WORLI SEA LINK</text>
+<text x="147" y="312" font-size="16" letter-spacing="3">ARABIAN SEA</text>
+</g>
+<path d="M579 429 543 380 527 338 534 292 510 263 528 218 505 187 471 169" fill="none" stroke="#473c33" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M471 169 449 152 418 144 407 119 379 107 350 116 327 112 309 96" fill="none" stroke="#905836" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="m347 119-33-4-19-18z" fill="#8d8676" stroke="#e2d3b3" stroke-width="2"/>
+<g font-family="system-ui,sans-serif" font-weight="650" font-size="23">
+<circle cx="309" cy="96" r="7" fill="#f0c88d"/><text x="141" y="88" fill="#f0c88d">Batteri Jetty</text><text x="141" y="110" fill="#d7decb" font-size="15">Worli Killa landing</text>
+<circle cx="471" cy="169" r="9" fill="#f0c88d" stroke="#4d443a" stroke-width="3"/><text x="492" y="157" fill="#312b24">Worli Fort</text>
+<text x="514" y="260" fill="#312b24" font-size="18">Inner lanes /</text><text x="550" y="280" fill="#312b24" font-size="18">fort approach</text>
+<circle cx="579" cy="429" r="7" fill="#f0c88d" stroke="#4d443a" stroke-width="3"/><text x="555" y="460" fill="#312b24" font-size="17">Village entry</text>
+<circle cx="362" cy="456" r="6" fill="#d6b485"/><text x="184" y="447" fill="#f0c88d" font-size="19">Cleveland Bunder</text><text x="188" y="473" fill="#e0d9c5" font-size="15">Separate landing</text>
+</g>
+<text x="32" y="510" fill="#d4decc" font-size="13" font-family="system-ui,sans-serif" letter-spacing="1.4">ILLUSTRATIVE ROUTE · RELATIVE LOCATIONS · NOT TO SCALE</text>
+</svg>

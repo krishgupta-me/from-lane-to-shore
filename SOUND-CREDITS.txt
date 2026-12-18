@@ -1,0 +1,17 @@
+# Recorded sound sources
+
+These are spot effects cut from public recordings. They are not recordings of this Worli Koliwada walk. Audio was trimmed, EQ’d, faded, resampled to mono, and mixed into the experience. No music, chime, or looping audio bed is included. The six shoe contacts are close-trimmed to 110–164 ms, low-cut, and mixed dry; the other recorded effects are unchanged.
+
+| Recording | Author | License | Used for |
+|---|---|---|---|
+| [walking indoors on concrete floor 1](https://freesound.org/people/FOSSarts/sounds/740419/) | FOSSarts | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | step |
+| [Footsteps Dirt Gravel](https://freesound.org/people/PotatokingXII/sounds/352870/) | PotatokingXII | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | gravel |
+| [male footsteps on wood floor 2](https://freesound.org/people/FOSSarts/sounds/740290/) | FOSSarts | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | wood |
+| [Gentle Waves - Quiet Beach](https://freesound.org/people/amholma/sounds/376795/) | amholma | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | lap |
+| [Splash](https://freesound.org/people/colorsCrimsonTears/sounds/547521/) | colorsCrimsonTears | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | dive, breach |
+| [Underwater recording of aquatic movement, bubbles and drops.](https://freesound.org/people/felix.blume/sounds/384218/) | felix.blume | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | bubble |
+| [ROPE_GOES_TIGHT.WAV](https://freesound.org/people/dansotak/sounds/137711/) | dansotak | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | rope |
+| [Trolley wheels](https://freesound.org/people/FreqWincy/sounds/711958/) | FreqWincy | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | wheel |
+| [hollow plastic box, dropped](https://freesound.org/people/Lemato/sounds/697092/) | Lemato | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | box |
+| [fish slap ground or snow writhing wet.flac](https://freesound.org/people/kyles/sounds/637530/) | kyles | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | fish |
+| [Freezer Ice Bucket](https://freesound.org/people/AlfredHitch/sounds/320722/) | AlfredHitch | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | ice |
